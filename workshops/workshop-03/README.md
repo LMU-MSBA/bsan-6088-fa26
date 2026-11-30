@@ -553,6 +553,11 @@ may use web search for this step. Ask for up to two more places that hold the
 data, with the URL, the form each offers, and where each got its data. Say
 not to collect any data. End with "Then stop."
 
+Your agent may run this search through Firecrawl, and each search and each
+page it reads uses credits. This step used 14 credits in my run. Check the
+Billing page in Firecrawl before you start. If you're low, tell your agent to
+read no more than two pages.
+
 Add a heading called "A source I checked" to `workshop-03/sources.md`. Under
 it, write the data you wanted, its source, and the form it comes in. Write which
 place you'd use and why. If none fits, name the stand-in you'd use and what it
