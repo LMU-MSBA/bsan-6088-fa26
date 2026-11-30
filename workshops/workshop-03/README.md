@@ -553,9 +553,9 @@ https://datasetsearch.research.google.com, https://catalog.data.gov, or
 https://www.kaggle.com/datasets.
 
 Then write a prompt yourself. Say what data you need and the question it
-answers. Say your agent may use web search for this step. Ask for up to two more places that hold the
-data, with the URL, the form each offers, and where each got its data. Say
-not to collect any data. End with "Then stop."
+answers. Say your agent may use web search for this step. Ask for up to two
+more places that hold the data, with the URL, the form each offers, and where
+each got its data. Say not to collect any data. End with "Then stop."
 
 Your agent may run this search through Firecrawl, and each search and each
 page it reads uses credits. This step used 14 credits in my run. Check the
