@@ -533,10 +533,10 @@ column too. Check one value against a source that isn't Wikipedia. A company's
 annual report, called a 10-K, is at https://www.sec.gov/edgar/search/. Type
 the company name and pick it from the list. Open the Form filter, pick 10-K,
 select the newest filing, and select "Open document." Then find total
-revenues in the report. It shows three years side
-by side, and the table is a year or two old, so find the year that matches.
-Banks and insurers count revenue another way, so pick a different company.
-Write both values in answer 5.
+revenues in the report. The report shows three years side by side, and the
+Wikipedia table is a year or two old, so find the year that matches. Banks
+and insurers count revenue another way, so pick a different company. Write
+both values in answer 5.
 
 You're done with this part when `workshop-03/data/largest_companies.csv`
 holds the table, one revenue value is checked against a 10-K, and your source
