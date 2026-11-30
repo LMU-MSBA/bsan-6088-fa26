@@ -177,9 +177,9 @@ permission modes is at https://code.claude.com/docs/en/permission-modes.
 Paste this prompt into your agent:
 
 ```text
-We're doing BSAN 6088 Workshop 3, a tour of three methods for getting data.
-Save the rules below as workshop-03/rules.md and follow them until I
-say the tour is over.
+We're doing a tour of three methods for getting data. Save the rules
+below as workshop-03/rules.md and follow them until I say the tour is
+over.
 
 1. I name the method for each pull. Use that method only. If it fails,
    stop and tell me. Don't switch to web search, your memory, or
