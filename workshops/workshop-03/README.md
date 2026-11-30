@@ -544,14 +544,16 @@ note has all five answers.
 
 ### Check one source of your own
 
-Pick a company you'd apply to, or one that looks like a capstone client. Name
-one kind of data you'd want about it, such as locations, prices, or job
-listings. Find one place that holds it yourself. Search at
+Pick a company you'd apply to, or one that looks like a capstone client. Start
+with a question someone there could ask, such as where to open the next store
+or how its prices compare with a rival's. Then name one kind of data that
+would answer it, such as locations, prices, or job listings. Find one place
+that holds it yourself. Search at
 https://datasetsearch.research.google.com, https://catalog.data.gov, or
 https://www.kaggle.com/datasets.
 
-Then write a prompt yourself. Say what data you need and why. Say your agent
-may use web search for this step. Ask for up to two more places that hold the
+Then write a prompt yourself. Say what data you need and the question it
+answers. Say your agent may use web search for this step. Ask for up to two more places that hold the
 data, with the URL, the form each offers, and where each got its data. Say
 not to collect any data. End with "Then stop."
 
