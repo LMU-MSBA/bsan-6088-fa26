@@ -362,7 +362,10 @@ Now check one number against the source:
 2. Find which year and which estimate the top number is. It won't match your
    file.
 3. Search for B19013 Los Angeles County and open the table.
-4. Pick the ACS 5-year estimates and the year in your request address.
+4. Click the arrow beside the table name, above the table. Pick the ACS
+   5-year estimates for the year in your request address, such as "2024: ACS
+   5-Year Estimates Detailed Tables." If the list of results hides the
+   table, close the list with the « button at its top.
 5. Compare Los Angeles County with your file.
 
 If you can't find the table, this address opens it for 2024:
