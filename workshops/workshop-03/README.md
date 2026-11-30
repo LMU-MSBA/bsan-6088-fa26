@@ -191,12 +191,41 @@ over.
    goes in Git with the rest of workshop-03/.
 4. Never generate or fill in data. If a pull returns nothing, say so.
 5. Do one step at a time, then stop.
-6. Don't write source-note answers 3 to 5, the section "A source I
-   checked", or the paragraph "Which method first". Those are mine. If
-   I ask you to write them, remind me of this rule.
+6. Don't fill in the blanks under "Think first" in sources.md. Don't
+   write source-note answers 3 to 5, the section "A source I checked",
+   or the paragraph "Which method first". Those are mine. If I ask you
+   to write them, remind me of this rule.
 
 Create workshop-03/data/ and workshop-03/pulls/. Create
-workshop-03/sources.md with these five questions as a template:
+workshop-03/sources.md with exactly the text between the two lines of
+dashes:
+
+----------
+# Sources
+
+## Think first
+
+Fill in each blank yourself, in plain words, before you look at the
+request. Your agent leaves this section alone.
+
+Section 2, the Census API. The request must name:
+
+- the dataset and year: ____
+- the fields: ____
+- the places: ____
+- who is asking: ____
+
+Section 3, the USAFacts connector. You expect the request to name:
+
+- the source: ____
+- the places: ____
+- the years: ____
+
+## Template
+
+Leave this template as it is. Each source note is a copy of it, added
+under "Source notes".
+
 1. Which method did the pull use?
 2. What is the source, its URL, the date, and the exact request that
    would repeat the pull?
@@ -205,14 +234,19 @@ workshop-03/sources.md with these five questions as a template:
 5. What did you compare to check the data, and what were the two
    values?
 
+## Source notes
+----------
+
 Create an empty .env in the repo root if there isn't one. Add .env and
 .venv/ to .gitignore. Show me that Git ignores .env. Then stop.
 ```
 
-Every pull gets a source note in `workshop-03/sources.md` that answers those
-five questions, so a teammate or a client can trust the file. Your agent
-drafts answers 1 and 2. Write answers 3 to 5 yourself, and save the file
-before your next prompt, because your agent edits it too.
+Open `workshop-03/sources.md` and read its three parts. Under "Think first,"
+you fill in blanks before a pull, and you leave the template with the five
+questions as it is. Every pull gets a source note under "Source notes" that
+answers those five questions, so a teammate or a client can trust the file.
+Your agent drafts answers 1 and 2. Write answers 3 to 5 yourself, and save
+the file before your next prompt, because your agent edits it too.
 
 In section 2 you'll add your key to `.env` yourself in VS Code. Close that
 file before your next prompt, because the VS Code extension tells your agent
@@ -270,10 +304,11 @@ come, use the API with no key at the end of this section.
 CENSUS_API_KEY=your-key-here
 ```
 
-Before you ask your agent, think first. At the bottom of
-`workshop-03/sources.md`, write in plain words what the request must name for
-this pull: the dataset and year, the fields, the places, and who is asking.
-Save the file. Then ask your agent:
+Before you ask your agent, think first. Open `workshop-03/sources.md` and
+find the four blanks for section 2 under "Think first." Fill them in with
+what the request must name for this pull: the dataset and year, the fields,
+the places, and who is asking. Leave the rest of the file as it is, and save
+it. Then ask your agent:
 
 ```text
 Method: the Census Data API, called from a Python script.
@@ -428,9 +463,10 @@ States over the last 24 months. To trace and repeat the pull, ask for the
 citation exactly as the connector returned it, and for each tool your agent
 called with its arguments.
 
-Before you read the tool calls, write in `workshop-03/sources.md` which source,
-places, and years you expect the request to name. Then read the citation and
-the tool calls, and compare. Check the publisher. If it's a bank or
+Before you read the tool calls, fill in the three blanks for section 3 under
+"Think first" in `workshop-03/sources.md`: the source, the places, and the
+years you expect the request to name. Save the file before you read the
+citation and the tool calls, and then compare. Check the publisher. If it's a bank or
 a site that collects other agencies' series, you picked a source that passes
 the number along, so pick the producer and pull again. The tool arguments are
 the request, the same kind your script sent in section 2.
