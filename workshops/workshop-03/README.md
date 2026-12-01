@@ -94,7 +94,7 @@ Both accounts are free, and you don't enter a card for either one.
 3. Select the activation link in that email.
 4. Open https://www.firecrawl.dev/student-program and scroll down to "Your
    student code."
-5. Copy the code.
+5. Copy the code. It was `STUDENTEDU` when I checked on Nov 30, 2026.
 6. Sign up for Firecrawl with your LMU email.
 7. In Firecrawl, open Settings, then Billing, then the Coupons tab.
 8. Enter the student code and select Apply.
