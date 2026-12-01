@@ -514,6 +514,10 @@ is a fair choice, so say that in answer 3.
 
 ### Pull the table
 
+Before you send the prompt, open the prompt's address in your browser and look
+at the first table. Note its column headings and the number of companies in
+the line above it, so you know what the CSV must hold.
+
 ```text
 Method: Firecrawl only, with its scrape tool.
 
@@ -528,15 +532,15 @@ Firecrawl tool you called and how many credits it used. Then stop.
 ```
 
 Ask for the source note. Then decide how you'll check this file, before you
-open the page. A check of a few rows can miss a bad cell, so scan a whole
-column too. Check one value against a source that isn't Wikipedia. A company's
-annual report, called a 10-K, is at https://www.sec.gov/edgar/search/. Type
-the company name and pick it from the list. Open the Form filter, pick 10-K,
-select the newest filing, and select "Open document." Then find total
-revenues in the report. The report shows three years side by side, and the
-Wikipedia table is a year or two old, so find the year that matches. Banks
-and insurers count revenue another way, so pick a different company. Write
-both values in answer 5.
+compare it with the page. A check of a few rows can miss a bad cell, so scan a
+whole column too. Check one value against a source that isn't Wikipedia. A
+company's annual report, called a 10-K, is at
+https://www.sec.gov/edgar/search/. Type the company name and pick it from the
+list. Open the Form filter, pick 10-K, select the newest filing, and select
+"Open document." Then find total revenues in the report. The report shows
+three years side by side, and the Wikipedia table is a year or two old, so
+find the year that matches. Banks and insurers count revenue another way, so
+pick a different company. Write both values in answer 5.
 
 You're done with this part when `workshop-03/data/largest_companies.csv`
 holds the table, one revenue value is checked against a 10-K, and your source
