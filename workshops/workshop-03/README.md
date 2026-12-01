@@ -100,8 +100,12 @@ Both accounts are free, and you don't enter a card for either one.
 8. Enter the student code and select Apply.
 
 The Census email can take a while, so go on with step 4. If it never comes,
-section 2 has an API that needs no key. If the student code doesn't apply,
-the free plan at https://www.firecrawl.dev/pricing has enough credits.
+section 2 has an API that needs no key.
+
+After you apply the code, Firecrawl asks for an ID check, and it adds the
+student credits when the check passes. If you'd rather not do the ID check,
+or the code doesn't apply, the free plan at https://www.firecrawl.dev/pricing
+has enough credits.
 
 You're done with this part when the Census Bureau has your key request, and
 the Billing page in Firecrawl shows your credits.
