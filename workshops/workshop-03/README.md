@@ -1,4 +1,4 @@
-# Workshop 3: getting the data
+# Workshop 3: Getting the Data
 
 In a capstone, the client's data often arrives late, thin, or locked behind an
 agreement. The same thing happens when you build a project for a job you're
